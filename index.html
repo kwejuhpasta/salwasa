@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>halo bisdig - Home</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;600&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Comic Neue", cursive;
+            background: #fff7d1;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: url("https://i.imgur.com/q7q8m9q.png") center/300px repeat;
+            animation: moveBg 10s linear infinite;
+        }
+
+        @keyframes moveBg {
+            from { background-position: 0 0; }
+            to { background-position: 300px 300px; }
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            color: #ff4c4c;
+            text-shadow: 3px 3px #ffe066;
+        }
+
+        .hero p {
+            font-size: 24px;
+        }
+
+        .emoji-row {
+            font-size: 50px;
+            margin-top: 20px;
+            animation: bounce 1.5s infinite alternate;
+        }
+
+        @keyframes bounce {
+            from { transform: translateY(0); }
+            to { transform: translateY(-15px); }
+        }
+
+        /* BOX PESAN */
+        .message-box {
+            margin: 30px auto;
+            background: #ffffff;
+            width: 80%;
+            max-width: 600px;
+            padding: 18px;
+            border-radius: 20px;
+            border: 4px dashed #ffa93a;
+            font-size: 22px;
+            color: #444;
+            line-height: 1.4;
+            box-shadow: 0px 5px #e89f22;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 30px;
+            background: #84ff6f;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 22px;
+            color: #333;
+            border: 3px solid #4CAF50;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+        }
+
+        footer {
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-top: 4px dashed #ffcd4b;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>🏡 Assalamualaikum Saa</h1>
+        <p>dari orang bogor, kelaz</p>
+
+        <div class="emoji-row">
+            🦄 🎈 🐻 🍭 🎨 🧸 🚀 🌈
+        </div>
+
+        <!-- ✨ TEMPAT PESAN -->
+        <div class="message-box">
+            Hadiah tak seberapa dariku karena kamu super membanggakan
+        </div>
+
+        <a class="btn" href="musik.html">➡ Masuk & Pilih Musik 🎵</a>
+    </div>
+
+    <footer>
+        💛 Bisnis Digital • Dibuat untuk kamu tersenyum 💛
+    </footer>
+
+</body>
+</html>
